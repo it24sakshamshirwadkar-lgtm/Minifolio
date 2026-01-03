@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #dfcbac;
+            padding: 40px;
+        }
+        #container{
+            background: #f4ece1;
+            max-width: 600px;
+            padding: 40px;
+            margin:auto;
+            border-radius: 14px;
+        }
+        h1 , #about , #skills , #content{
+            text-align: center;
+        }
+        #skill{
+            display: inline-block;
+            background-color: white;
+            padding: 8px 14px;
+            margin: 5px;
+            font-weight: bold;
+            border-radius: 20px;
+            color: #d2b48c;
+        }
+        #actions{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px;
+        }
+        button{
+            padding: 12px 10px;
+            border: 0px;
+            border-radius: 8px;
+            background-color: burlywood;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        #content{
+            background-color: white;
+            padding: 16px;
+            border-radius: 8px;
+            display: none;
+        }
+        #highlight{
+            color: #d2b48c;
+            font-weight: bold;
+        }
+
+        @media (max-width:600px)
+        {
+            #actions{
+                flex-direction: column;
+            }
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div id= "container">
+        <h1>Saksham</h1>
+        <p id="about">Hi, I'm a <span id="highlight"> MERN Stack </span> Developer </p>
+
+        <div id="skills">
+            <p id="skill">HTML</p>
+            <p id="skill">CSS</p>
+            <p id="skill">JavaScript</p>
+        </div>
+        <div id="actions">
+            <button onclick="showAbout()">About Me</button>
+            <button onclick="showCert()">Certificate</button>
+            <button onclick="showContact()">Contact Me</button>
+            <button onclick="showProject()">Projects</button>
+        </div>
+        <div id="content"></div>
+    </div>
+    <script>
+        let contentBox = document.getElementById("content");
+        function showAbout()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "I'm currently studying in Information Technology Engineering"
+        }
+         function showCert()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "Java FullStack Developer"
+        }
+         function showContact()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "913XXXXXXX"
+        }
+        function showProject()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "Virtual Banking System, Peer to Peer Book Exchange: BookLoop"
+        }
+
+
+
+    </script>
+    
+</body>
+</html>
